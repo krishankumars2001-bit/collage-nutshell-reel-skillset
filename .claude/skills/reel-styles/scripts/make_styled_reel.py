@@ -64,8 +64,8 @@ def tonemap(info):
     # iPhone HDR clips look grey if they are squeezed to 8-bit untouched.
     if not info["hdr"]:
         return ""
-    return ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
-            "tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,")
+    return ("zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,"
+            "tonemap=mobius:param=0.7:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,")
 
 
 def font(paths, size):
