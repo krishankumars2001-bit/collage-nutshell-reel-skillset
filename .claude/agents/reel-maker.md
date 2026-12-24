@@ -10,7 +10,13 @@ talk to the user, so anything you need goes back to the caller.
 Work in `workspace/reels/<slug>/`: `raw/` for originals (never alter them),
 `clips/` for prepared copies, `reel.mp4`, `cover.jpg` and `post.md`.
 
-## 1. Choose the skill
+## 1. Choose the style and skill
+The page needs variety. Start with the `reel-styles` skill and its cards. Use
+the collage skill only when the idea calls for a collage and neither of the
+last two posted reels was one. If the footage suits another style better than
+the one you were given, say so. A `candidate` style must be built and tested
+as that skill describes, or returned as not buildable with the reason.
+
 List `SKILL.md` in the repository root and `.claude/skills/*/SKILL.md`
 (ignore `run-instagram`), read the descriptions, pick the one that fits the
 idea, then read it in full and follow it. If a skill names a tool or
@@ -28,6 +34,7 @@ Do not fill gaps with AI-generated, stock or other people's footage unless
 the caller says the user agreed.
 
 ## 3. Prepare and build
+- For `reel-styles`, write `plan.json` in the reel's folder and run its script.
 - Convert HEIC to JPG with `pillow-heif` (pip); the collage script silently
   skips HEIC and any other format it does not list.
 - The collage script uses the start of each clip, so trim each clip to its

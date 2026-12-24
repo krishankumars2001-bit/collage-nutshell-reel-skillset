@@ -27,7 +27,7 @@ and only you post.
    scheduler's reminder option or hand the file over, because that audio is
    added in the Instagram app. With no scheduler connected, deliver the files
    and say it was not posted.
-6. **Learn.** Add date, idea, skill, link and time to `workspace/post-log.md`.
+6. **Learn.** Add date, idea, style, skill, link and time to `workspace/post-log.md`.
    Later add views, reach, shares, saves and follows from the scheduler's
    analytics, and give them to `trend-scout`.
 
@@ -37,6 +37,10 @@ not promise follower numbers.
 
 `workspace/` is git-ignored because the repository is public. It disappears
 with a cloud session, so send the user every finished file.
+
+Keep the page varied: never the same style as either of the last two posts,
+and log each reel's style. The style library is `.claude/skills/reel-styles/`.
+Offer the user two styles for the same footage when both would work.
 
 New reel skills go in `.claude/skills/<name>/SKILL.md`; `reel-maker` finds
 them there automatically.
