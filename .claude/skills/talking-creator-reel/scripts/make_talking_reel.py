@@ -293,7 +293,7 @@ def main():
                "-f", "concat", "-safe", "0", "-i", str(tmp / "parts.txt"),
                "-f", "concat", "-safe", "0", "-i", str(tmp / "caps.txt"),
                "-i", str(voice)]
-        chain = (f"[1:v]fps={FPS},format=rgba[c];[0:v][c]overlay=eof_action=pass[v];"
+        chain = (f"[1:v]fps={FPS},format=rgba[c];[0:v][c]overlay=eof_action=repeat[v];"
                  "[2:a]loudnorm=I=-15:TP=-1.5,aresample=44100,apad[a]")
         amap = "[a]"
         if plan.get("music"):
