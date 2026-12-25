@@ -22,6 +22,7 @@ style of the last two posted reels. Let the footage decide:
 | 8 to 12 sharp photos | `photo-inside-photo-zoom` | `zoom` |
 | Candid clips with good real sound | `camcorder-home-video` | `camcorder` |
 | Dancing, jumping, confetti | `velocity-dance-edit` | `velocity` |
+| The user talking, teaching or narrating | `talking-creator` | use the `talking-creator-reel` skill |
 
 ## Build
 
