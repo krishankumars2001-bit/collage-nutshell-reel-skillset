@@ -27,7 +27,8 @@ style of the last two posted reels. Let the footage decide:
 Candidates, not buildable yet: `window-to-my-world`, `three-panel-recap`,
 `zoom-out-place-reveal`, `yes-but-split-screen`,
 `tiny-text-zoom`, `word-by-word-beat-montage`, `typed-command-match-cut`,
-`freeze-frame-question`, `one-take-walkthrough`, `live-word-ladder`.
+`freeze-frame-question`, `one-take-walkthrough`, `live-word-ladder`,
+`cartoon-intro-to-real`.
 
 ## Build
 
