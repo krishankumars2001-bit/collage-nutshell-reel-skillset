@@ -24,7 +24,7 @@ style of the last two posted reels. Let the footage decide:
 | Dancing, jumping, confetti | `velocity-dance-edit` | `velocity` |
 | The user talking, teaching or narrating | `talking-creator` | use the `talking-creator-reel` skill |
 
-Candidates, not buildable yet: `window-to-my-world`, `three-panel-recap`,
+Candidates, not buildable yet: `wrong-sound-object-gag`, `stop-motion-making-of`, `window-to-my-world`, `three-panel-recap`,
 `zoom-out-place-reveal`, `yes-but-split-screen`,
 `tiny-text-zoom`, `word-by-word-beat-montage`, `typed-command-match-cut`,
 `freeze-frame-question`, `one-take-walkthrough`, `live-word-ladder`,
