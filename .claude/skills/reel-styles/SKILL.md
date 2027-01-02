@@ -28,7 +28,8 @@ Candidates, not buildable yet: `wrong-sound-object-gag`, `stop-motion-making-of`
 `zoom-out-place-reveal`, `yes-but-split-screen`,
 `tiny-text-zoom`, `word-by-word-beat-montage`, `typed-command-match-cut`,
 `freeze-frame-question`, `one-take-walkthrough`, `live-word-ladder`,
-`cartoon-intro-to-real`, `ins-and-outs-list`, `confetti-pop-on-beat`.
+`cartoon-intro-to-real`, `ins-and-outs-list`, `confetti-pop-on-beat`,
+`cropped-photo-reveal`, `bad-day-walk`, `percentage-loading`.
 
 ## Build
 

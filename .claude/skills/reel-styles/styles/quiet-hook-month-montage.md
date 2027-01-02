@@ -1,7 +1,8 @@
 # Quiet hook, month montage
 
 Status: ready (`montage`)
-Trend state: current, seasonal (first recorded 2026-12-24)
+Trend state: still growing in mid-December 2026; the year version is now at the end
+of its season (first recorded 2026-12-24, updated 2027-01-02)
 
 Also known as: "I feel like I haven't done much this year", "A random day in".
 
@@ -28,6 +29,7 @@ cuts, drawtext labels. Give photos a slight push-in. No special filming.
 ## Evidence
 Confidence: medium. Several sources agree, but only search summaries were read.
 - Chatfuel, 1 to 7 Dec 2026, reports 240,000 Reels on the recap sound: https://chatfuel.com/blog/instagram-reels-trends-2026-12-01
+- Chatfuel, 15 to 21 Dec 2026, reports 303,000, up from 274,000 a week earlier: https://chatfuel.com/blog/instagram-reels-trends-2026-12-15
 - Hook Studio guide, undated (month labels, clip length): https://www.hookstudio.ai/guides/how-to-make-a-year-recap-video
 - On4t, undated, about TikTok: https://on4t.com/blog/what-is-the-i-havent-done-much-this-year-tiktok-trend-the-year-end-recap-everyone-is-posting
 - We The People, undated: https://www.wethepeople.com.au/blog/now-trending-i-feel-like-i-havent-done-much-this-year-and-whats-on-my-sd-card
